@@ -111,7 +111,9 @@ Titres parus (incluant dans le futur et dans l'hypothétique):
         </tr>
         <tr>
             <td>
-                Monsieur Gaboué est à venir!
+                Monsieur Gaboué se réveille tout croustillant un matin d'automne.
+                Son mur a un trou béant qu'il évite d'adresser depuis des mois, mais
+                avec le froid qui arrive, il est temps de trouver une solution.
             </td>
         </tr>
         <tr>
